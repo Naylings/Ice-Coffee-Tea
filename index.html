@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Coffee Shop</title>
+
+        <!-- Bootstrap CSS ONLY -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+            rel="stylesheet"
+        />
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body class="cs">
+        <!-- NAVBAR (layout) -->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container-fluid px-5">
+                <a class="navbar-brand" href="#/">
+                    <div class="logo">Coffee</div>
+                </a>
+
+                <!-- TANPA bootstrap JS → toggle di-hilangkan -->
+                <ul class="navbar-nav mx-auto d-flex flex-row gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#/?section=about">About us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#/menu">Our Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#/?section=contact">Contact</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-3">
+                    <div class="search-wrapper">
+                        <input
+                            type="search"
+                            class="form-control search-input"
+                            placeholder="Cappuccino"
+                        />
+                    </div>
+                    <a href="#" class="btn btn-outline-dark position-relative">
+                        <i class="bi bi-cart"></i>
+                        <!-- Badge jumlah item -->
+                        <span
+                            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                        >
+                            3
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ROUTER VIEW -->
+        <main id="app"></main>
+
+        <!-- FOOTER (layout) -->
+        <!-- FOOTER -->
+        <footer id="contact" class="footer-section">
+            <div class="container">
+                <div class="row">
+        
+                    <!-- Brand -->
+                    <div class="col-md-4 footer-content">
+                        <h3 class="footer-title">CoffeeTime</h3>
+                        <p class="footer-text">
+                            Serving premium coffee with passion. Enjoy the best coffee experience with us.
+                        </p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Twitter</a>
+                        </div>
+                    </div>
+        
+                    <!-- Links -->
+                    <div class="col-md-4 footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+        
+                    <!-- Support -->
+                    <div class="col-md-4 footer-links">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+        
+                </div>
+        
+                <div class="footer-bottom">
+                    © 2026 CoffeeTime. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+
+        <!-- JS -->
+        <script src="js/router.js"></script>
+        <script src="js/app.js"></script>
+    </body>
+</html>
